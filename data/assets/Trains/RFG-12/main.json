@@ -1,0 +1,12 @@
+{
+      "name":"RFG-12", 
+
+      "sprites":{
+            "body":[["body.svg","body.svg"],{
+                  "position": [100,250], "scale":2.4
+            }],
+            
+            "wheels": []
+      },
+      "scripts": ["main.js"]
+}

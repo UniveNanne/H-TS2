@@ -1,0 +1,71 @@
+{
+      "traction speed": 0.080,
+      "brake speed": 0.09,
+      
+      "motor audio":{
+            "events": {
+                  "custom-audio": [
+                        ["Pickpocket.mp3",{ "volume": 1 }],
+                        ["NextStation.mp3",{ "volume": 1 }],
+                        ["NextStation.mp3",{ "volume": 0 }]
+                  ],
+                  
+                  "bell": ["audio/Ding.mp3",{ "volume": 1 }],
+                  
+                  "warn-doors": ["audio/warn.wav",{ "volume": 1 }],
+                  
+                  "open-doors": ["audio/DoorsO.wav",{ "volume": 1 }],
+                  
+                  "close-doors": ["audio/DoorsC.wav",{ "volume": 1 }],
+       
+                  "button-press": ["audio/press.mp3",{ "volume": 0.5 }],
+                  
+                  "urgencyBrack-press": ["audio/unBrake.mp3",{ "volume": 1 }],
+   
+                  "manipulator-change": ["audio/manipula.mp3",{ "volume": 1 }],
+
+                  "disable-brack": ["audio/airhigh.mp3",{ "volume": 0.6 }]
+            },
+
+            "start-motor": ["audio/VLV.mp3", {
+                  "volume": 0
+            }],
+
+            "traction-start-audio": ["audio/start.wav",{
+                  "volume": 0
+            }],
+
+            "traction-stop-audio": ["audio/VLV.mp3",{
+                  "volume": 0
+            }],
+                  
+            "start-audio": ["audio/euh.wav",{
+                  "max-speed": 100,
+                  "disable onTration": false,
+                  "allow pitch": [true,0.055],
+                  "volume": 0.7
+            }],
+
+            "brack-ambiance": ["audio/.mp3",{
+                  "volume": 0
+            }],
+                  
+            "loop-ambiance": ["audio/ambiance3.mp3",{
+                  "volume":0.7,
+                  "allow autoplay":true,
+                  "only motor on": false
+            }],
+
+            "ambiance": ["audio/electrical.wav",{
+                  "allow pitch": [true,0.05],
+                  "allow volumeManipulatorSync": false,
+                  "volume": 0.6
+            }],
+                  
+            "ambiance2": ["audio/ambiance3.mp3",{
+                  "allow pitch": [true,0.055],
+                  "allow volumeManipulatorSync": false,
+                  "volume": 0.7
+            }]
+      }
+}

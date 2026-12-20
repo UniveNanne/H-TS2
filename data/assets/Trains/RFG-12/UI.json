@@ -1,0 +1,14 @@
+{
+      "center": {
+            "backgroundColor": ["#c7b4ed","#8c80a8"],
+            "padding": "0"
+      },
+
+      "speed-center": {
+            "backgroundColor": ["#6c6281","#453e5e"],
+            "padding": "0"
+      },
+      
+      "is-BackgroundImages": false,
+      "backgroundImages":["cabine.png",{ "x":40, "y":550, "scale":0.85 }]
+}
