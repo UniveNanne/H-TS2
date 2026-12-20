@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>HTML</title>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <button style="position: absolute; left: 1100px; background: rgb(15, 209, 15); z-index: 2; top: 309px; scale: 1;" onclick="play()" >Play</button>
+  <a>other :</a>
+  <button onclick="window.location = 'trainEditor.html';" >objectEditor</button>
+  
+  <a style="position: absolute; text-align: center; color: white; width: 500px; background-color: #FFFFFF73; border-radius: 5px; z-index: 1; height: 270px; left: 376px; top: 35px;" id="description">...</a>
+
+
+  <a href="#" style="position: absolute; text-align: center; color: rgb(0, 136, 255); background-color: #36363682; padding: 7px; border-radius: 5px; z-index: 2; left: 26px; top: 225px;">Game</a>
+
+  <a href="#" style="position: absolute; text-align: center; color: rgb(0, 136, 255); background-color: #36363682; padding: 7px; border-radius: 5px; z-index: 2; left: 26px; top: 265px;">Tutoriel</a>
+
+  <a href="#" style="position: absolute; text-align: center; color: rgb(0, 136, 255); background-color: #36363682; padding: 7px; border-radius: 5px; z-index: 2; left: 26px; top: 305px;">Tools</a>
+
+  <a href="#" style="position: absolute; text-align: center; color: rgb(0, 136, 255); background-color: #36363682; padding: 7px; border-radius: 5px; z-index: 2; left: 26px; top: 345px;">Credits</a>
+
+
+  <div id="bg" style="position: absolute;">
+    <div id="bg" style="position: absolute; width: 1400px; height: 1000px; opacity: 0.7; border-radius: 5px; left: -10px; z-index: 0; top: -25px;"></div>
+
+    <div style="position: absolute; width: 300px; height: 900px; opacity: 1; border: 7px solid rgb(32, 32, 32); border-radius: 5px; left: -40px; top: 0px; background-color: rgb(93, 103, 115);"></div>
+    <img style="position: absolute; padding: 10px; padding-top: 20px; padding-bottom: 20px; border: 5px solid rgb(32, 32, 32); z-index: 2; border-radius: 5px; left: 0px; scale: 0.8; top: 0px; background-color: rgb(78, 78, 78);" src="main/images/lily-icon.svg" alt="">
+    <div style="position: absolute; width: 300px; height: 0px; opacity: 0.7; border: 7px solid rgb(32, 32, 32); border-radius: 5px; left: -40px; top: 180px; background-color: rgb(94, 94, 94);"></div>
+    
+
+  
+    <div style="position: absolute; width: 1050px; height: 900px; opacity: 1; border: 7px solid rgb(32, 32, 32); border-radius: 5px; left: 320px; top: 0px; background-color: #363636;"></div>
+
+    <div style="position: absolute; width: 500px; height: 300px; opacity: 0.7; border-radius: 5px; scale: 0.9; left: 868px; top: -2px; background-color: white;"></div>
+
+  </div>
+  
+  <div id="main" style="position: absolute; left: 440px; width: 800px; top: 270px; scale: 1;">
+    <hr style="position: absolute; z-index: 4; left: 0px; width: 800px; top: 55px;">
+    <a style="position: absolute; z-index: 4; left: 7px; width: 700px; top: 75px; color: white;" >Trains :</a>
+    <input style="position: absolute; z-index: 4; left: 60px; top: 75px; background-color: white;" name="" id="T" value="" />
+    <div id="trainlist" style="position: absolute; top: 100px; width: 800px; height: 85px; background-color: #FFFFFF73; border: 2px dashed white"></div>
+  
+    <a style="position: absolute; z-index: 4; left: 10px; width: 500px; top: 250px; color: white;" >Maps :</a>
+    <input style="position: absolute; z-index: 4; left: 60px; top: 250px; background-color: white;" name="" id="M" value="" />
+    <div id="mapslist" style="position: absolute; top: 275px; width: 800px; height: 85px; background-color: #FFFFFF73; border: 2px dashed white"></div>
+
+    <a style="position: absolute; z-index: 4; left: 5px; width: 500px;top: 405px; color: white;" >Lignes :</a>
+    <input onchange="reloadList()" style="position: absolute; z-index: 4; left: 60px; top: 405px; background-color: white;" name="" id="L" value="" />
+    <div id="lignelist" style="position: absolute; top: 430px; width: 800px; height: 85px; background-color: #FFFFFF73; border: 2px dashed white"></div>
+  </div>
+  
+  <style>
+    
+    #bg {
+      background-color: #676768;
+      background-image:  url("main/images/BG.png");
+      background-size: 20px;
+    }
+    
+        body {
+  font-size: 12pt;
+  background-color: black;
+  color: white;
+  font-family: vcr;
+  text-shadow: 1px 0.5px 2px grey;
+}
+
+@font-face {
+   font-family: vcr; src: url('main/fonts/ParisineRegular.woff2'); 
+}
+  </style>
+  <script src="main/scripts/menu/menu.js"></script>
+
+  </script>
+</body>
+</html>
